@@ -2,15 +2,15 @@
  * Represents a rectangle.
  */
 public class Rectangle {
-    private double width;
-    private double height;
+  private double width;
+  private double height;
 
-    /**
-     * Constructs a rectangle.
-     *
-     * @param w the width
-     * @param h the height
-     */
+  /**
+   * Constructs a rectangle.
+   *
+   * @param w the width
+   * @param h the height
+   */
     public Rectangle(double w, double h) {
         this.width = w;
         this.height = h;
