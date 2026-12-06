@@ -16,31 +16,31 @@ public class Rectangle {
     this.height = h;
   }
 
-    /**
-     * Calculates the area of the rectangle.
-     *
-     * @return the area
-     */
+  /**
+   * Calculates the area of the rectangle.
+   *
+   * @return the area
+   */
   public double area() {
     return width * height;
   }
 
-    /**
-     * Scales the rectangle.
-     *
-     * @param factor the scaling factor
-     */
+  /**
+   * Scales the rectangle.
+   *
+   * @param factor the scaling factor
+   */
   public void scale(double factor) {
     width = width * factor;
     height = height * factor;
   }
 
-    /**
-     * Checks whether this rectangle is larger than another rectangle.
-     *
-     * @param other the rectangle to compare
-     * @return whether this rectangle has a larger area
-     */
+  /**
+   * Checks whether this rectangle is larger than another rectangle.
+   *
+   * @param other the rectangle to compare
+   * @return whether this rectangle has a larger area
+   */
   public boolean isLargerThan(Rectangle other) {
     return area() > other.area();
   }
